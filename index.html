@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Sorry 💗</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #fff0f4, #fce1eb 55%, #f8d9e8);
+      color: #633b4c;
+    }
+    .card {
+      width: min(100%, 520px); text-align: center; padding: 42px 28px;
+      background: rgba(255,255,255,.82); border: 1px solid #fff;
+      border-radius: 28px; box-shadow: 0 18px 55px rgba(130,65,91,.14);
+    }
+    .heart { font-size: 48px; margin-bottom: 12px; animation: float 2s ease-in-out infinite; }
+    h1 { margin: 0 0 14px; color: #b94f78; font-size: clamp(2rem, 7vw, 2.8rem); }
+    p { font-size: 1.08rem; line-height: 1.75; margin: 10px 0; }
+    .signature { margin-top: 24px; color: #b94f78; font-weight: 700; font-size: 1.15rem; }
+    button {
+      margin-top: 22px; border: 0; border-radius: 999px; padding: 14px 24px;
+      background: #c75b83; color: white; font-size: 1rem; font-weight: 650;
+      cursor: pointer; box-shadow: 0 7px 18px rgba(199,91,131,.25);
+      transition: transform .2s, background .2s;
+    }
+    button:hover { transform: translateY(-2px); background: #ad456e; }
+    #note { display: none; margin-top: 22px; padding: 16px; border-radius: 16px; background: #fff0f5; }
+    .tiny { margin-top: 24px; font-size: .85rem; color: #a77b8e; }
+    @keyframes float { 50% { transform: translateY(-7px); } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="heart">💗</div>
+    <h1>Sorry, baby!</h1>
+    <p>Glti zali na, oru? 🥺</p>
+    <p>I’m really sorry, baby. I never wanted to upset you. You mean so much to me, and I hope we can talk it out and make things okay.</p>
+    <p class="signature">I love you so much, baby. 💞</p>
+    <p>— Your Diyu</p>
+    <button type="button" onclick="showNote()">Tap for one more thing 💌</button>
+    <div id="note">No matter what, you are very special to me. I’m sorry, and I’ll try to do better. 💗</div>
+    <div class="tiny">Made with lots of love ✨</div>
+  </main>
+  <script>
+    function showNote() {
+      const note = document.getElementById('note');
+      note.style.display = note.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
